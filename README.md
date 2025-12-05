@@ -6,6 +6,7 @@
 
 ## 🚀 Acceso al Proyecto
 - **🔗 Repositorio GitHub:** https://github.com/AleOva/fraud-hunter-gt
+- **   Dominio:** fraud-hunter-gt.vercel.app
 
 ## 📋 Descripción
 Sistema web para análisis forense de mensajes fraudulentos (SMS, WhatsApp, correos) con detección de patrones de estafa en tiempo real.
